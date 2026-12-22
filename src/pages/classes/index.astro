@@ -18,7 +18,7 @@ const classes = (await getCollection('classes')).sort((a, b) => a.data.order - b
           <span class="class-index__copy">
             <small>{entry.data.eyebrow}</small>
             <strong>{entry.data.title}</strong>
-            <span lang="ja">{entry.data.japaneseTitle}</span>
+            <span lang="ja"><AnnotatedText text={entry.data.japaneseTitle} /></span>
             <p><AnnotatedText text={entry.data.summary} /></p>
           </span>
           <span class="class-index__arrow" aria-hidden="true">↗</span>

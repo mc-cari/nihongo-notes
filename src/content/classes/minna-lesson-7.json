@@ -32,6 +32,19 @@
       "caution": "Choose the verb from the sentence viewpoint: あげます follows the thing from giver to recipient; もらいます describes the receiver obtaining it."
     },
     {
+      "id": "family-viewpoint",
+      "title": "Choose the family term from your viewpoint",
+      "pattern": "（[[私の|わたしの]]）[[父|ちち]]／[[母|はは]]・[[お父さん|おとうさん]]／[[お母さん|おかあさん]]",
+      "summary": "Use [[父|ちち]] and [[母|はは]] for your own parents when speaking to someone outside your family. Use [[お父さん|おとうさん]] and [[お母さん|おかあさん]] for another person's parents, or when calling your own parent directly.",
+      "detail": "This is mainly a viewpoint and politeness distinction, not a fixed “my” versus “your” distinction. Context can make [[お父さん|おとうさん]] mean your, his, or her father; add [[私の|わたしの]] or [[あなたの|あなたの]] when the owner needs to be explicit.",
+      "examples": [
+        {"tokens": [{"text":"私","reading":"わたし","gloss":"my / I"},{"text":"の","gloss":"of / possessive"},{"text":"父","reading":"ちち","gloss":"father (my own, when speaking to outsiders)"},{"text":"は","gloss":"topic marker"},{"text":"会社員","reading":"かいしゃいん","gloss":"office worker"},{"text":"です","gloss":"is"},{"text":"。","plain":true}],"english":"My father is an office worker."},
+        {"tokens": [{"text":"お父さん","reading":"おとうさん","gloss":"your / someone else's father"},{"text":"は","gloss":"topic marker"},{"text":"お元気","reading":"おげんき","gloss":"well / healthy"},{"text":"です","gloss":"is"},{"text":"か","gloss":"question marker"},{"text":"。","plain":true}],"english":"How is your father?"},
+        {"tokens": [{"text":"お母さん","reading":"おかあさん","gloss":"Mom"},{"text":"、","plain":true},{"text":"ありがとう","gloss":"thank you"},{"text":"。","plain":true}],"english":"Mom, thank you."}
+      ],
+      "caution": "When talking about your own parents to someone outside your family, prefer [[父|ちち]] and [[母|はは]]. [[お父さん|おとうさん]] and [[お母さん|おかあさん]] are natural when addressing your parent directly."
+    },
+    {
       "id": "already-not-yet",
       "title": "Check whether it is done",
       "pattern": "もう Verb ましたか → はい、もう Verb ました／いいえ、まだです",

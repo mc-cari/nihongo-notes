@@ -35,7 +35,7 @@ export const particles: Particle[] = [
     examples: [
       { tokens: [w('私', 'わたし', 'I'), w('は', undefined, 'topic marker'), w('学生', 'がくせい', 'student'), w('です', undefined, 'am / is'), p('。')], english: 'As for me, I am a student.' },
       { tokens: [w('袋', 'ふくろ', 'bag'), w('は', undefined, 'contrast marker'), w('要りません', 'いりません', 'do not need'), p('。')], english: 'I do not need a bag (though I may need something else).', note: 'The contrast may stay unspoken.' },
-    ], classes: ['grammar-basics', 'convenience-store'],
+    ], classes: ['grammar-basics', 'convenience-store', 'minna-lesson-8'],
   },
   {
     id: 'ga', kana: 'が', spoken: 'ga', role: 'subject / identification',

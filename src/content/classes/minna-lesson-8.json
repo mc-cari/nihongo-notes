@@ -1,0 +1,74 @@
+{
+  "title": "Describing people, places, and things",
+  "japaneseTitle": "みんなの[[日本語|にほんご]] [[第8課|だいはちか]]",
+  "order": 9,
+  "kind": "lesson",
+  "bookLesson": 8,
+  "eyebrow": "Minna no Nihongo · Lesson 8",
+  "summary": "Ask what someone or something is like, then describe it with な-adjectives and い-adjectives in affirmative or negative sentences.",
+  "sourceFiles": ["みんなの日本語　第8課 .pdf"],
+  "takeaways": ["どんな must modify a noun; どう stands on its own.", "A な-adjective takes な before a noun but drops it before です.", "Make an い-adjective negative by changing final い to くないです."],
+  "grammar": [
+    {
+      "id": "ask-for-description",
+      "title": "Ask what something is like",
+      "pattern": "Noun は どんな Noun ですか／Noun は どうですか",
+      "summary": "Use どんな directly before a noun to ask what kind of person, place, or thing it is. Use どうですか after the topic to ask more generally how it is.",
+      "examples": [
+        {"tokens": [{"text":"京都","reading":"きょうと","gloss":"Kyoto"},{"text":"は","gloss":"topic marker"},{"text":"どんな","gloss":"what kind of"},{"text":"町","reading":"まち","gloss":"city"},{"text":"です","gloss":"is"},{"text":"か","gloss":"question marker"},{"text":"。","plain":true}],"english":"What kind of city is Kyoto?"},
+        {"tokens": [{"text":"東京","reading":"とうきょう","gloss":"Tokyo"},{"text":"の","gloss":"of / possessive"},{"text":"生活","reading":"せいかつ","gloss":"daily life"},{"text":"は","gloss":"topic marker"},{"text":"どう","gloss":"how / what is it like"},{"text":"です","gloss":"is"},{"text":"か","gloss":"question marker"},{"text":"。","plain":true}],"english":"What is life in Tokyo like?"}
+      ],
+      "caution": "どんな cannot stand alone in this pattern: say どんな[[町|まち]]ですか, but [[町|まち]]はどうですか."
+    },
+    {
+      "id": "adjectives-before-nouns",
+      "title": "Put an adjective before a noun",
+      "pattern": "な-Adjective な Noun／い-Adjective Noun",
+      "summary": "Insert な between a な-adjective and the noun it describes. An い-adjective keeps its final い and connects directly to the noun.",
+      "examples": [
+        {"tokens": [{"text":"東京","reading":"とうきょう","gloss":"Tokyo"},{"text":"は","gloss":"topic marker"},{"text":"便利な","reading":"べんりな","gloss":"convenient"},{"text":"町","reading":"まち","gloss":"city"},{"text":"です","gloss":"is"},{"text":"。","plain":true}],"english":"Tokyo is a convenient city."},
+        {"tokens": [{"text":"京都","reading":"きょうと","gloss":"Kyoto"},{"text":"は","gloss":"topic marker"},{"text":"古い","reading":"ふるい","gloss":"old"},{"text":"町","reading":"まち","gloss":"city"},{"text":"です","gloss":"is"},{"text":"。","plain":true}],"english":"Kyoto is an old city."}
+      ],
+      "caution": "The な belongs only before the noun: [[静かな|しずかな]][[町|まち]], but [[町|まち]]は[[静かです|しずかです]]."
+    },
+    {
+      "id": "adjective-predicates",
+      "title": "End a description with です",
+      "pattern": "Noun は な-Adjective です／い-Adjective です",
+      "summary": "At the end of a polite affirmative sentence, a な-adjective appears without な, while an い-adjective keeps its final い before です.",
+      "examples": [
+        {"tokens": [{"text":"私","reading":"わたし","gloss":"my / I"},{"text":"の","gloss":"of / possessive"},{"text":"部屋","reading":"へや","gloss":"room"},{"text":"は","gloss":"topic marker"},{"text":"きれいです","gloss":"is clean"},{"text":"。","plain":true}],"english":"My room is clean."},
+        {"tokens": [{"text":"東京","reading":"とうきょう","gloss":"Tokyo"},{"text":"の","gloss":"of / possessive"},{"text":"生活","reading":"せいかつ","gloss":"daily life"},{"text":"は","gloss":"topic marker"},{"text":"楽しいです","reading":"たのしいです","gloss":"is enjoyable"},{"text":"。","plain":true}],"english":"Life in Tokyo is enjoyable."}
+      ],
+      "caution": "Do not add な before です: say きれいです, not きれいなです."
+    },
+    {
+      "id": "adjective-negatives",
+      "title": "Make adjective descriptions negative",
+      "pattern": "な-Adjective じゃ／では ありません・い-Adjective くないです",
+      "summary": "Negate a な-adjective with じゃありません or the more formal ではありません. For an い-adjective, replace final い with くないです.",
+      "examples": [
+        {"tokens": [{"text":"今日","reading":"きょう","gloss":"today"},{"text":"は","gloss":"topic marker"},{"text":"暇","reading":"ひま","gloss":"free / unbusy"},{"text":"じゃありません","gloss":"am not"},{"text":"。","plain":true}],"english":"I am not free today."},
+        {"tokens": [{"text":"私","reading":"わたし","gloss":"my / I"},{"text":"の","gloss":"of / possessive"},{"text":"部屋","reading":"へや","gloss":"room"},{"text":"は","gloss":"topic marker"},{"text":"広くないです","reading":"ひろくないです","gloss":"is not spacious"},{"text":"。","plain":true}],"english":"My room is not spacious."}
+      ],
+      "caution": "いい is irregular in the negative: use よくないです, not いくないです."
+    },
+    {
+      "id": "degree-with-adjectives",
+      "title": "Show the strength of a description",
+      "pattern": "とても／すごく + affirmative・あまり／[[全然|ぜんぜん]] + negative",
+      "summary": "Use とても or すごく to strengthen an affirmative description. At this level, pair あまり or [[全然|ぜんぜん]] with a negative form; use まあまあ or [[少し|すこし]] for a moderate degree.",
+      "examples": [
+        {"tokens": [{"text":"サンティアゴ","gloss":"Santiago"},{"text":"は","gloss":"topic marker"},{"text":"とても","gloss":"very"},{"text":"賑やかです","reading":"にぎやかです","gloss":"is lively"},{"text":"。","plain":true}],"english":"Santiago is very lively."},
+        {"tokens": [{"text":"日本語","reading":"にほんご","gloss":"Japanese language"},{"text":"は","gloss":"topic marker"},{"text":"あまり","gloss":"not very (with negative)"},{"text":"簡単","reading":"かんたん","gloss":"easy"},{"text":"じゃありません","gloss":"is not"},{"text":"。","plain":true},{"text":"少し","reading":"すこし","gloss":"a little"},{"text":"難しいです","reading":"むずかしいです","gloss":"is difficult"},{"text":"。","plain":true}],"english":"Japanese is not very easy. It is a little difficult."}
+      ],
+      "caution": "For the beginner pattern, do not leave あまり or [[全然|ぜんぜん]] with an affirmative ending; make the adjective negative."
+    }
+  ],
+  "recall": [
+    {"prompt":"How do you ask “What kind of city is Kyoto?”","answer":"[[京都|きょうと]]はどんな[[町|まち]]ですか。"},
+    {"prompt":"Which form goes before a noun: きれい or きれいな?","answer":"きれいな: for example, きれいな[[部屋|へや]]."},
+    {"prompt":"How do you say “It is not very new”?","answer":"あまり[[新しくないです|あたらしくないです]]。"}
+  ],
+  "related": {"particles":["wa"],"verbs":[],"adjectives":["i-adjectives","na-adjectives"]}
+}
