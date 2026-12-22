@@ -23,7 +23,7 @@ const plainSummary = data.summary.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, '$1');
         <p class="eyebrow">{data.eyebrow}</p>
         <h1>{data.title}</h1>
       </div>
-      <span class="class-lead__jp" lang="ja">{data.japaneseTitle}</span>
+      <span class="class-lead__jp" lang="ja"><AnnotatedText text={data.japaneseTitle} /></span>
     </div>
     <div class="class-lead__summary">
       <p><AnnotatedText text={data.summary} /></p>
